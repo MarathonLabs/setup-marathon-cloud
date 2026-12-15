@@ -36,13 +36,13 @@
     "@typescript-eslint/eslint-plugin": "^8.57.0",
     "@typescript-eslint/parser": "^8.57.0",
     "@vercel/ncc": "^0.38.4",
-    "@vitest/coverage-v8": "4.1.0",
+    "@vitest/coverage-v8": "4.1.12",
     "eslint": "^8.57.0",
     "husky": "^9.1.7",
     "prettier": "^3.8.1",
     "pretty-quick": "^4.2.2",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.0"
+    "vitest": "^4.1.12"
   },
   "dependencies": {
     "@actions/core": "^3.0.0",
